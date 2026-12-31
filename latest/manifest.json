@@ -1,39 +1,44 @@
 {
   "schema_version": 1,
   "feed_version": "muse-feed-v1",
-  "digest_date": "2026-12-31",
-  "generated_at": "2026-12-31T23:47:20+08:00",
+  "digest_date": "2027-01-01",
+  "generated_at": "2027-01-01T06:10:57+08:00",
   "timezone": "Asia/Shanghai",
-  "row_count": 51,
+  "row_count": 82,
   "kpis": {
-    "new_today": 51,
-    "pushed_today": 14,
+    "new_today": 29,
+    "pushed_today": 15,
     "expiring_7d": 2,
     "expiring_7d_verified": 0,
     "verified_active": 0,
-    "active_total": 51,
+    "active_total": 79,
     "by_channel": {
-      "airline_web": 50,
-      "email_imap": 1
+      "airline_web": 77,
+      "email_imap": 2
     },
     "by_verification": {
-      "未核实": 44,
-      "部分核实": 7
+      "未核实": 70,
+      "部分核实": 9
     },
     "top_brands": [
       {
-        "source_id": "3F",
-        "brand": "FLYONE Armenia",
-        "count": 2
+        "source_id": "S4",
+        "brand": "Azores Airlines",
+        "count": 4
       },
       {
-        "source_id": "8B",
-        "brand": "TransNusa",
-        "count": 2
+        "source_id": "3F",
+        "brand": "FLYONE Armenia",
+        "count": 3
       },
       {
         "source_id": "BF",
         "brand": "French Bee",
+        "count": 3
+      },
+      {
+        "source_id": "8B",
+        "brand": "TransNusa",
         "count": 2
       },
       {
@@ -52,37 +57,32 @@
         "count": 2
       },
       {
-        "source_id": "P4",
-        "brand": "Air Peace",
+        "source_id": "FB",
+        "brand": "Bulgaria Air",
         "count": 2
       },
       {
-        "source_id": "S4",
-        "brand": "Azores Airlines",
+        "source_id": "HM",
+        "brand": "Air Seychelles",
         "count": 2
       },
       {
-        "source_id": "VS",
-        "brand": "Virgin Atlantic",
+        "source_id": "I2",
+        "brand": "Iberia Express",
         "count": 2
-      },
-      {
-        "source_id": "4N",
-        "brand": "Air North",
-        "count": 1
       }
     ]
   },
   "run": {
-    "started_at": "2026-12-31T20:10:19+08:00",
-    "finished_at": "2026-12-31T22:16:10+08:00",
-    "elapsed_sec": 7550.3,
+    "started_at": "2027-01-01T04:30:04+08:00",
+    "finished_at": "2027-01-01T06:10:57+08:00",
+    "elapsed_sec": 6052.6,
     "channels": {
       "email": {
-        "records": 1
+        "records": 5
       },
       "web": {
-        "records": 75
+        "records": 67
       },
       "x": {
         "records": 0
