@@ -2,7 +2,7 @@
   "schema_version": 1,
   "feed_version": "muse-feed-v1",
   "digest_date": "2026-12-31",
-  "generated_at": "2026-12-31T23:07:21+08:00",
+  "generated_at": "2026-12-31T23:47:20+08:00",
   "timezone": "Asia/Shanghai",
   "row_count": 51,
   "kpis": {
@@ -17,7 +17,8 @@
       "email_imap": 1
     },
     "by_verification": {
-      "未核实": 51
+      "未核实": 44,
+      "部分核实": 7
     },
     "top_brands": [
       {
