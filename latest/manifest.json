@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "feed_version": "muse-feed-v1",
+  "digest_date": "2026-12-31",
+  "generated_at": "2026-12-31T22:36:54+08:00",
+  "timezone": "Asia/Shanghai",
+  "row_count": 52,
+  "kpis": {
+    "new_today": 52,
+    "pushed_today": 15,
+    "expiring_7d": 2,
+    "expiring_7d_verified": 0,
+    "verified_active": 0,
+    "active_total": 52,
+    "by_channel": {
+      "airline_web": 51,
+      "email_imap": 1
+    },
+    "by_verification": {
+      "未核实": 52
+    },
+    "top_brands": [
+      {
+        "source_id": "3F",
+        "brand": "FLYONE Armenia",
+        "count": 2
+      },
+      {
+        "source_id": "8B",
+        "brand": "TransNusa",
+        "count": 2
+      },
+      {
+        "source_id": "BF",
+        "brand": "French Bee",
+        "count": 2
+      },
+      {
+        "source_id": "BJ",
+        "brand": "Nouvelair",
+        "count": 2
+      },
+      {
+        "source_id": "BS",
+        "brand": "US-Bangla Airlines",
+        "count": 2
+      },
+      {
+        "source_id": "CD",
+        "brand": "Corendon Dutch Airlines",
+        "count": 2
+      },
+      {
+        "source_id": "P4",
+        "brand": "Air Peace",
+        "count": 2
+      },
+      {
+        "source_id": "QP",
+        "brand": "Akasa Air",
+        "count": 2
+      },
+      {
+        "source_id": "S4",
+        "brand": "Azores Airlines",
+        "count": 2
+      },
+      {
+        "source_id": "VS",
+        "brand": "Virgin Atlantic",
+        "count": 2
+      }
+    ]
+  },
+  "run": {
+    "started_at": "2026-12-31T20:10:19+08:00",
+    "finished_at": "2026-12-31T22:16:10+08:00",
+    "elapsed_sec": 7550.3,
+    "channels": {
+      "email": {
+        "records": 1
+      },
+      "web": {
+        "records": 75
+      },
+      "x": {
+        "records": 0
+      }
+    },
+    "errors": {
+      "facebook": "BrowserType.launch_persistent_context: Timeout 180000ms exceeded."
+    }
+  }
+}
