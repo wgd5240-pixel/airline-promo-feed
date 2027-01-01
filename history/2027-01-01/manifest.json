@@ -2,27 +2,53 @@
   "schema_version": 1,
   "feed_version": "muse-feed-v1",
   "digest_date": "2027-01-01",
-  "generated_at": "2027-01-01T10:16:54+08:00",
+  "generated_at": "2027-01-01T15:33:25+08:00",
   "timezone": "Asia/Shanghai",
-  "row_count": 40,
+  "row_count": 53,
   "kpis": {
-    "new_today": 11,
-    "pushed_today": 15,
-    "expiring_7d": 2,
+    "new_today": 24,
+    "pushed_today": 30,
+    "expiring_7d": 3,
     "expiring_7d_verified": 0,
     "verified_active": 0,
-    "active_total": 38,
+    "active_total": 51,
     "by_channel": {
-      "airline_web": 38
+      "airline_web": 50,
+      "facebook": 1
     },
     "by_verification": {
-      "未核实": 28,
+      "未核实": 41,
       "部分核实": 10
     },
     "top_brands": [
       {
+        "source_id": "AK",
+        "brand": "AirAsia",
+        "count": 3
+      },
+      {
+        "source_id": "VS",
+        "brand": "Virgin Atlantic",
+        "count": 3
+      },
+      {
         "source_id": "BJ",
         "brand": "Nouvelair",
+        "count": 2
+      },
+      {
+        "source_id": "J9",
+        "brand": "Jazeera Airways",
+        "count": 2
+      },
+      {
+        "source_id": "JM",
+        "brand": "Jambojet",
+        "count": 2
+      },
+      {
+        "source_id": "SA",
+        "brand": "South African Airways",
         "count": 2
       },
       {
@@ -31,64 +57,40 @@
         "count": 2
       },
       {
-        "source_id": "VS",
-        "brand": "Virgin Atlantic",
-        "count": 2
-      },
-      {
         "source_id": "3F",
         "brand": "FLYONE Armenia",
+        "count": 1
+      },
+      {
+        "source_id": "4N",
+        "brand": "Air North",
         "count": 1
       },
       {
         "source_id": "5O",
         "brand": "ASL Airlines France",
         "count": 1
-      },
-      {
-        "source_id": "8B",
-        "brand": "TransNusa",
-        "count": 1
-      },
-      {
-        "source_id": "9P",
-        "brand": "Fly Jinnah",
-        "count": 1
-      },
-      {
-        "source_id": "A9",
-        "brand": "Georgian Airways",
-        "count": 1
-      },
-      {
-        "source_id": "AD",
-        "brand": "Azul",
-        "count": 1
-      },
-      {
-        "source_id": "AH",
-        "brand": "Air Algérie",
-        "count": 1
       }
     ]
   },
   "run": {
-    "started_at": "2027-01-01T04:30:04+08:00",
-    "finished_at": "2027-01-01T06:10:57+08:00",
-    "elapsed_sec": 6052.6,
+    "started_at": "2027-01-01T14:15:25+08:00",
+    "finished_at": "2027-01-01T15:33:25+08:00",
+    "elapsed_sec": 4679.98,
     "channels": {
       "email": {
-        "records": 5
+        "records": 0
       },
       "web": {
-        "records": 67
+        "records": 52
       },
       "x": {
         "records": 0
+      },
+      "facebook": {
+        "records": 1
       }
     },
-    "errors": {
-      "facebook": "BrowserType.launch_persistent_context: Timeout 180000ms exceeded."
-    }
+    "errors": {}
   }
 }
