@@ -1,6 +1,6 @@
 # 航司与 OTA 促销日报 · 2027-01-01
 
-> 生成时间：2027-01-01 06:10（北京时间 UTC+8）  
+> 生成时间：2027-01-01 10:16（北京时间 UTC+8）  
 > 本期推送 15 条，全部截止时间已统一换算为北京时间。
 
 ## 二、候选与待核实
@@ -31,23 +31,7 @@
 - 发现通道：官网
 - 来源：[www.jambojet.com](https://www.jambojet.com/en-us/plan-your-trip/nowtravelready-discount-vouchers)
 
-### 4. 【未核实】Aeroitalia · 无码活动
-
-- 截止：未标明截止时间
-- 摘要：Aeroitalia offers vacation deals from Salerno starting at 190 € for the Epiphany holiday period.
-- 核实说明：语义抽取 confidence=0.80
-- 发现通道：官网
-- 来源：[www.aeroitalia.com](https://www.aeroitalia.com/ponti-weekend/ponte-dell-epifania-2027-da-salerno)
-
-### 5. 【未核实】Aeroitalia · 无码活动
-
-- 截止：未标明截止时间
-- 摘要：Aeroitalia offers vacation packages from Salerno starting at 240 € for the Capodanno holiday.
-- 核实说明：语义抽取 confidence=0.90
-- 发现通道：官网
-- 来源：[www.aeroitalia.com](https://www.aeroitalia.com/ponti-weekend/ponte-di-capodanno-2027-da-salerno)
-
-### 6. 【未核实】French Bee · 无码活动
+### 4. 【未核实】French Bee · 无码活动
 
 - 截止：未标明截止时间
 - 摘要：Promotional offer for French Bee card
@@ -55,16 +39,7 @@
 - 发现通道：官网
 - 来源：[www.frenchbee.com](https://www.frenchbee.com/en/frenchbee-good-deals-card)
 
-### 7. 【未核实】Air Niugini · 无码活动
-
-- 截止：未标明截止时间
-- 摘要：Air Niugini offers 20% off on domestic flights. No code needed.
-- 适用条件：Valid until 10/06/2026
-- 核实说明：语义抽取 confidence=0.90
-- 发现通道：官网
-- 来源：[www.airniugini.com.pg](https://www.airniugini.com.pg/latestoffers-sitemap.xml)
-
-### 8. 【未核实】Scandinavian Airlines · 无码活动
+### 5. 【未核实】Scandinavian Airlines · 无码活动
 
 - 截止：未标明截止时间
 - 摘要：SAS offers Black Friday deals for flights to destinations across Europe, the US, and Asia. Book early to secure seats and avoid popular departure times.
@@ -73,32 +48,7 @@
 - 发现通道：官网
 - 来源：[www.flysas.com](https://www.flysas.com/be-en/campaign/black-friday-deals)
 
-### 9. 【未核实】Pegasus Airlines · 无码活动
-
-- 截止：未标明截止时间
-- 摘要：BolPoints can be used twice their value for certain ancillary services during this campaign.
-- 适用条件：N/A
-- 核实说明：语义抽取 confidence=1.00
-- 发现通道：官网
-- 来源：[www.flypgs.com](https://www.flypgs.com/sitemaps/en/campaigns-1.xml)
-
-### 10. 【未核实】Iberia Express · 无码活动
-
-- 截止：未标明截止时间
-- 摘要：Asistencia para pasajeros con necesidades especiales | Iberia Express Iberia Express Extras de tu vuelo Reserva hotel Menú en el avión Alquiler de coche Seguro de viaje Transfer Reserva de parking Películas y series en tu vuelo Info para vo
-- 核实说明：官网页面文本提取，未做带码试算
-- 发现通道：官网
-- 来源：[www.iberiaexpress.com](https://www.iberiaexpress.com/informacion-general/informacion-pasajero/antes-de-volar/necesidades-especiales)
-
-### 11. 【未核实】Iberia Express · 无码活动
-
-- 截止：未标明截止时间
-- 摘要：Equipaje especial | Iberia Express Iberia Express Extras de tu vuelo Reserva hotel Menú en el avión Alquiler de coche Seguro de viaje Transfer Reserva de parking Películas y series en tu vuelo Info para volar Check-in online Equipaje Tarifa
-- 核实说明：官网页面文本提取，未做带码试算
-- 发现通道：官网
-- 来源：[www.iberiaexpress.com](https://www.iberiaexpress.com/informacion-general/informacion-pasajero/antes-de-volar/equipaje/facturado/especial)
-
-### 12. 【未核实】Bulgaria Air · 无码活动
+### 6. 【未核实】Bulgaria Air · 无码活动
 
 - 截止：未标明截止时间
 - 摘要：Flight Deals - Special Offers from Bulgaria Air Destinations Services Passenger information Help BG Login Explore our best offers Book a flight Manage my booking Online check-in Book a flight Manage my booking Online check-in One Way Round 
@@ -106,23 +56,7 @@
 - 发现通道：官网
 - 来源：[air.bg](https://air.bg/en/offers)
 
-### 13. 【未核实】Air Seychelles · 无码活动
-
-- 截止：未标明截止时间
-- 摘要：Travel info Travel info Plan & Book Best Fare Finder Travel Information Airport Information Route Map Special Assistance Cabin Classes Special Meals In-Flight Entertainment Fare Rules Group Booking Domestic Services Domestic Resident Fares 
-- 核实说明：官网页面文本提取，未做带码试算
-- 发现通道：官网
-- 来源：[www.airseychelles.com](https://www.airseychelles.com/en/special-meals)
-
-### 14. 【未核实】Air Seychelles · 无码活动
-
-- 截止：未标明截止时间
-- 摘要：Travel info Travel info Plan & Book Best Fare Finder Travel Information Airport Information Route Map Special Assistance Cabin Classes Special Meals In-Flight Entertainment Fare Rules Group Booking Domestic Services Domestic Resident Fares 
-- 核实说明：官网页面文本提取，未做带码试算
-- 发现通道：官网
-- 来源：[www.airseychelles.com](https://www.airseychelles.com/en/travel-info/cargo-sales-agent-offices)
-
-### 15. 【未核实】Jazeera Airways · 无码活动
+### 7. 【未核实】Jazeera Airways · 无码活动
 
 - 截止：未标明截止时间
 - 摘要：Flight Deals, Offers & Vouchers | Jazeera Airways Kuwait --> --> Book Flight Manage Manage Booking Check-in Flight Status My trips Extras Seat & Priority Baggage Upgrades At the Airport Services Travel Extras Plan trip Where we fly Baggage 
@@ -130,10 +64,75 @@
 - 发现通道：官网
 - 来源：[www.jazeeraairways.com](https://www.jazeeraairways.com/en-kw/deals)
 
+### 8. 【部分核实】Air Arabia · `RAMADAN`
+
+- 截止：未标明截止时间
+- 摘要：Save up to 40% this Ramadan! LOGIN Click here to active Air Rewards and complete your registration {{ firstName }} Activate Air Rewards {{points | formatPoints}} AirRewards Points Dashboard Logout {{ selectedText || 'Please select' }} Selec
+- 核实说明：官方源复核通过：页面在架且含代码 RAMADAN（2027-01-01 北京时间）
+- 发现通道：官网
+- 来源：[www.airarabia.com](https://www.airarabia.com/en/landing-pages/ramadan/ramadan-promo-de)
+
+### 9. 【未核实】flyadeal · 无码活动
+
+- 截止：未标明截止时间
+- 摘要：Book a Flight, Cheap Flights, Flight Tickets - flyadeal Build NO:- Release_4.4 - 17-12-202601 -->
+- 核实说明：官网页面文本提取，未做带码试算
+- 发现通道：官网
+- 来源：[www.flyadeal.com](https://www.flyadeal.com/en/search-flight)
+
+### 10. 【部分核实】Scandinavian Airlines · 无码活动
+
+- 截止：未标明截止时间
+- 摘要：SAS Skip to content Close Book SAS Holidays My trips My trips Travel extras Check in Low Fare Calendar Explore Destinations Flight routes SAS for Work Travel Pass for Work EuroBonus About EuroBonus Membership Levels Award finder Partner Fli
+- 核实说明：官方源复核通过：页面在架且含活动信息（2027-01-01 北京时间）
+- 发现通道：官网
+- 来源：[www.flysas.com](https://www.flysas.com/be-en/campaign)
+
+### 11. 【部分核实】Singapore Airlines · `DBS50OFF`
+
+- 截止：2027-01-01 23:59（北京时间 UTC+8）
+- 摘要：Singapore Airlines Flight Deals & Partner Offers | Singapore Airlines Plan travel Flying with us Travel info PPS Club & KrisFlyer Corporate Help Feedback Singapore · English Log in Sign Up --> Singapore English UK Home Plan travel Singapore
+- 适用条件：KPSQSG; BONUS12
+- 核实说明：官网页面文本提取，未做带码试算
+- 发现通道：官网
+- 来源：[www.singaporeair.com](https://www.singaporeair.com/en_UK/sg/plan-travel/local-promotions/offers/)
+
+### 12. 【未核实】Georgian Airways · 无码活动
+
+- 截止：未标明截止时间
+- 摘要：Notice : Undefined variable: meta in /var/www/vhosts/georgian-airways.com/httpdocs/public/application/views/layouts/header.php on line 57 Notice : Trying to access array offset on value of type null in /var/www/vhosts/georgian-airways.com/h
+- 核实说明：官网页面文本提取，未做带码试算
+- 发现通道：官网
+- 来源：[georgian-airways.com](https://georgian-airways.com/en/deals)
+
+### 13. 【未核实】Pakistan International Airlines · 无码活动
+
+- 截止：未标明截止时间
+- 摘要：PIA | Great People to Fly With - Online Discounts No Foreign Transaction Charges on International Ticket Purchases Using Pakistani Cards - Please Click Here Travel Advisory for Dual Nationality Passengers Travelling to Pakistan - Please Cli
+- 核实说明：官网页面文本提取，未做带码试算
+- 发现通道：官网
+- 来源：[www.piac.com.pk](https://www.piac.com.pk/deals/online-discounts)
+
+### 14. 【未核实】LAM Mozambique Airlines · 无码活动
+
+- 截止：未标明截止时间
+- 摘要：Bilhetes Promocionais - LAM Reservas Online Check-in Online A Sua Viagem Bilhetes de Passagem Check-In Check-In Online Informações de Viagem Destinos Destinos Nacionais Destinos Internacionais Bagagem Geral Bagagem de Cabine Bagagem de Porã
+- 核实说明：官网页面文本提取，未做带码试算
+- 发现通道：官网
+- 来源：[www.lam.co.mz](https://www.lam.co.mz/pt/servico-ao-cliente/faq-s/bilhetes-promocionais)
+
+### 15. 【未核实】FLYONE Armenia · 无码活动
+
+- 截止：未标明截止时间
+- 摘要：Условия ваучера --> Toggle navigation Log in Регистрация Инфо Инфо Бронирование вылета Направления Календарь рейсов Группы тарифов Типы пассажиров Групповое бронирование FLYONE Мобильное приложение Часто задаваемые вопросы До вылета Регистр
+- 核实说明：官网页面文本提取，未做带码试算
+- 发现通道：官网
+- 来源：[flyone.eu:443](https://flyone.eu:443/ru/How-to-book/Voucher-conditions)
+
 ## 数据口径与核实说明
 
-- 今日新发现：29 条；今日推送：15 条；累计入库：82 条。
-- 通道分布（累计）：官网 77、邮件 5。
+- 今日新发现：11 条；今日推送：15 条；累计入库：40 条。
+- 通道分布（累计）：官网 38、邮件 2。
 - 已核实：同航线、同日期、同票价品牌的无码对照价低于或等于带码价，且全程未登录。
 - 部分核实：已完成对照但未发现价差，或仅有官方一手来源、尚未完成带码试算。
 - 未核实：仅从公开页面/邮件/社媒提取，或试算命中登录墙/解析失败；请自行二次确认。
