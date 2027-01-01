@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "feed_version": "muse-feed-v1",
+  "digest_date": "2027-01-02",
+  "generated_at": "2027-01-02T06:05:48+08:00",
+  "timezone": "Asia/Shanghai",
+  "row_count": 80,
+  "kpis": {
+    "new_today": 7,
+    "pushed_today": 11,
+    "expiring_7d": 0,
+    "expiring_7d_verified": 0,
+    "verified_active": 0,
+    "verified_total": 25,
+    "active_total": 73,
+    "by_channel": {
+      "airline_web": 59,
+      "facebook": 14
+    },
+    "by_verification": {
+      "未核实": 48,
+      "部分核实": 25
+    },
+    "top_brands": [
+      {
+        "source_id": "VS",
+        "brand": "Virgin Atlantic",
+        "count": 4
+      },
+      {
+        "source_id": "XR",
+        "brand": "Corendon Airlines Europe",
+        "count": 4
+      },
+      {
+        "source_id": "4N",
+        "brand": "Air North",
+        "count": 3
+      },
+      {
+        "source_id": "B6",
+        "brand": "JetBlue Airways",
+        "count": 3
+      },
+      {
+        "source_id": "LG",
+        "brand": "Luxair",
+        "count": 3
+      },
+      {
+        "source_id": "AK",
+        "brand": "AirAsia",
+        "count": 2
+      },
+      {
+        "source_id": "BJ",
+        "brand": "Nouvelair",
+        "count": 2
+      },
+      {
+        "source_id": "J9",
+        "brand": "Jazeera Airways",
+        "count": 2
+      },
+      {
+        "source_id": "JM",
+        "brand": "Jambojet",
+        "count": 2
+      },
+      {
+        "source_id": "S4",
+        "brand": "Azores Airlines",
+        "count": 2
+      }
+    ]
+  },
+  "run": {
+    "started_at": "2027-01-02T04:30:01+08:00",
+    "finished_at": "2027-01-02T06:05:48+08:00",
+    "elapsed_sec": 5747.34,
+    "channels": {
+      "email": {
+        "records": 1
+      },
+      "web": {
+        "records": 44
+      },
+      "x": {
+        "records": 0
+      },
+      "facebook": {
+        "records": 18
+      }
+    },
+    "errors": {}
+  }
+}
