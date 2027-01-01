@@ -2,7 +2,7 @@
   "schema_version": 1,
   "feed_version": "muse-feed-v1",
   "digest_date": "2027-01-01",
-  "generated_at": "2027-01-01T18:46:04+08:00",
+  "generated_at": "2027-01-01T23:45:00+08:00",
   "timezone": "Asia/Shanghai",
   "row_count": 73,
   "kpis": {
@@ -11,6 +11,7 @@
     "expiring_7d": 3,
     "expiring_7d_verified": 0,
     "verified_active": 0,
+    "verified_total": 20,
     "active_total": 71,
     "by_channel": {
       "airline_web": 58,
