@@ -2,7 +2,7 @@
   "schema_version": 1,
   "feed_version": "muse-feed-v1",
   "digest_date": "2027-01-02",
-  "generated_at": "2027-01-02T10:33:44+08:00",
+  "generated_at": "2027-01-02T10:38:25+08:00",
   "timezone": "Asia/Shanghai",
   "row_count": 80,
   "kpis": {
@@ -11,40 +11,25 @@
     "expiring_7d": 0,
     "expiring_7d_verified": 0,
     "verified_active": 0,
-    "verified_total": 29,
-    "active_total": 73,
+    "verified_total": 22,
+    "active_total": 62,
     "by_channel": {
-      "airline_web": 59,
+      "airline_web": 48,
       "facebook": 14
     },
     "by_verification": {
-      "未核实": 44,
-      "部分核实": 29
+      "未核实": 40,
+      "部分核实": 22
     },
     "top_brands": [
       {
         "source_id": "VS",
         "brand": "Virgin Atlantic",
-        "count": 4
+        "count": 3
       },
       {
         "source_id": "XR",
         "brand": "Corendon Airlines Europe",
-        "count": 4
-      },
-      {
-        "source_id": "4N",
-        "brand": "Air North",
-        "count": 3
-      },
-      {
-        "source_id": "B6",
-        "brand": "JetBlue Airways",
-        "count": 3
-      },
-      {
-        "source_id": "LG",
-        "brand": "Luxair",
         "count": 3
       },
       {
@@ -71,6 +56,21 @@
         "source_id": "S4",
         "brand": "Azores Airlines",
         "count": 2
+      },
+      {
+        "source_id": "SK",
+        "brand": "Scandinavian Airlines",
+        "count": 2
+      },
+      {
+        "source_id": "trip_com",
+        "brand": "Trip.com",
+        "count": 2
+      },
+      {
+        "source_id": "3F",
+        "brand": "FLYONE Armenia",
+        "count": 1
       }
     ]
   },
